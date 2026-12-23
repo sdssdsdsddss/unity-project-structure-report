@@ -1,0 +1,17 @@
+{
+  "name": "com.sdasd.project-structure-report",
+  "displayName": "Unity Project Structure Report",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "Readable asset tree, scene hierarchy and script line reports.",
+  "license": "MIT",
+  "author": {
+    "name": "sdssdsdsddss",
+    "url": "https://github.com/sdssdsdsddss"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sdssdsdsddss/unity-project-structure-report.git"
+  },
+  "documentationUrl": "https://github.com/sdssdsdsddss/unity-project-structure-report#readme"
+}

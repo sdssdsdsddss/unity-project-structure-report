@@ -1,0 +1,1 @@
+{"name": "Reusable.StructureReport.Tests", "references": ["Reusable.StructureReport"], "includePlatforms": ["Editor"], "optionalUnityReferences": ["TestAssemblies"], "autoReferenced": false}
